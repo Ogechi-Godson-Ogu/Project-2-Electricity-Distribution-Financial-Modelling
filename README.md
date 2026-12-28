@@ -45,8 +45,6 @@ The project covers four electricity distribution network areas:
 
 **Financial year:** 1 April to 31 March of the following calendar year.
 
-For example, the 2022 financial year runs from 1 April 2022 to 31 March 2023.
-
 ## 3. Tools and Technologies
 
 - Microsoft Excel
@@ -99,11 +97,11 @@ Annual Fixed Charge (£) = Daily Import Fixed Charge (pence) × Number of Days i
 
 The model accounted for the number of days in each financial year, including the leap-year adjustment in 2024.
 
-### 5.4 Revenue Aggregation by Charging Band
+### 5.4 Annual Fixed-Charge Aggregation by Charging Band
 
-SUMIF and SUMIFS were used to aggregate annual fixed charges for customers within each residual charging band.
+SUMIF and SUMIFS were used to aggregate annual import fixed charges for customers within each Residual Charging Group (RCG) band.
 
-The aggregation was completed separately for Bands 1, 2, 3 and 4 across all six financial years.
+The aggregation was performed separately for Bands 1, 2, 3 and 4 across all six financial years, providing a basis for comparing fixed-charge values across customer categories.
 
 ### 5.5 PivotTable Validation
 
@@ -119,13 +117,15 @@ The percentage changes in annual fixed charges were calculated to identify incre
 
 Percentage Change (%) = (Current Year Value − Previous Year Value) ÷ Previous Year Value × 100
 
-### 5.7 Revenue Contribution Analysis
+### 5.7 Fixed-Charge Contribution Analysis
 
-The contribution of each residual charging band to the total annual fixed charges was calculated.
+The contribution of each residual charging band to the total annual import fixed charges was calculated.
 
 **Formula:**
 
-Revenue Split (%) = Annual Fixed Charges for a Charging Band ÷ Total Annual Fixed Charges × 100
+Fixed-Charge Contribution (%) = Annual Fixed Charges for a Charging Band ÷ Total Annual Fixed Charges × 100
+
+This analysis shows the proportion of total annual fixed charges attributable to each customer band.
 
 ### 5.8 Customer Growth Analysis
 
@@ -155,9 +155,8 @@ This output presents:
 - Year-on-year percentage changes.
 - PivotTable-based aggregation for validation.
 - Comparative financial analysis across the reporting period.
-
-### Output 3: Customer Revenue and Growth Output
-
+  
+### Output 3: Customer Distribution and Fixed-Charge Analysis
 This output presents:
 
 - Annual fixed-charge aggregation by charging band.
@@ -206,8 +205,8 @@ The following figures represent the total annual import fixed charges calculated
 - Band 2 was the largest contributor from 2022 through 2026.
 - In 2026, Band 2 accounted for approximately 42.85% of total annual fixed charges.
 - The total annual fixed charges declined between 2024 and 2026.
-
-## 8. Customer Distribution and Growth Analysis
+  
+## 8. Customer Distribution and Year-on-Year Changes
 
 Customer counts were analysed across Residual Charging Groups Bands 1–4 for 2022–2026.
 
