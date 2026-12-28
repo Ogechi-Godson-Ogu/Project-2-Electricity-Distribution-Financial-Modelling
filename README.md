@@ -271,7 +271,7 @@ The workbook also contains supporting instruction and administrative sheets.
 The following PDF reports provide detailed revenue outputs and customer revenue growth analysis for each electricity distribution network.
 
 ### 1. East Midlands (EMEB)
-- [Customer Revenue Growth Analysis](https://github.com/Ogechi-Godson-Ogu/Project-2-Electricity-Distribution-Financial-Modelling/blob/main/Project%20Documentation/EMEB_Financial_Modelling_Customer_Revenue_Growth_Project_2.pdf)
+- [EMEB Customer Revenue Growth Report](https://raw.githubusercontent.com/Ogechi-Godson-Ogu/Project-2-Electricity-Distribution-Financial-Modelling/main/Project%20Documentation/EMEB_Financial_Modelling_Customer_Revenue_Growth_Project_2.pdf)
 - [Revenue Output Analysis](https://github.com/Ogechi-Godson-Ogu/Project-2-Electricity-Distribution-Financial-Modelling/blob/main/Project%20Documentation/EMEB_Financial_Modelling_Revenue_Output_Project_2.pdf)
 
 ### 2. West Midlands (MIDE)
