@@ -266,6 +266,26 @@ The workbook contains 12 principal analytical sheets:
 
 The workbook also contains supporting instruction and administrative sheets.
 
+## Supporting Documentation
+
+The following PDF reports provide detailed revenue outputs and customer revenue growth analysis for each electricity distribution network.
+
+### 1. East Midlands (EMEB)
+- [Customer Revenue Growth Analysis](https://github.com/Ogechi-Godson-Ogu/Project-2-Electricity-Distribution-Financial-Modelling/blob/main/Project%20Documentation/EMEB_Financial_Modelling_Customer_Revenue_Growth_Project_2.pdf)
+- [Revenue Output Analysis](https://github.com/Ogechi-Godson-Ogu/Project-2-Electricity-Distribution-Financial-Modelling/blob/main/Project%20Documentation/EMEB_Financial_Modelling_Revenue_Output_Project_2.pdf)
+
+### 2. West Midlands (MIDE)
+- [Customer Revenue Growth Analysis](https://github.com/Ogechi-Godson-Ogu/Project-2-Electricity-Distribution-Financial-Modelling/blob/main/Project%20Documentation/MIDE_Financial_Modelling_Customer_Revenue_Growth_Project_2.pdf)
+- [Revenue Output Analysis](https://github.com/Ogechi-Godson-Ogu/Project-2-Electricity-Distribution-Financial-Modelling/blob/main/Project%20Documentation/MIDE_Financial_Modelling_Revenue_Output_Project_2.pdf)
+
+### 3. South Wales (SWAE)
+- [Customer Revenue Growth Analysis](https://github.com/Ogechi-Godson-Ogu/Project-2-Electricity-Distribution-Financial-Modelling/blob/main/Project%20Documentation/SWAE_Financial_Modelling_Customer_Revenue_Growth_Project_2.pdf)
+- [Revenue Output Analysis](https://github.com/Ogechi-Godson-Ogu/Project-2-Electricity-Distribution-Financial-Modelling/blob/main/Project%20Documentation/SWAE_Financial_Modelling_Revenue_Output_Project_2.pdf)
+
+### 4. South West (SWEB)
+- [Customer Revenue Growth Analysis](https://github.com/Ogechi-Godson-Ogu/Project-2-Electricity-Distribution-Financial-Modelling/blob/main/Project%20Documentation/SWEB_Financial_Modelling_Customer_Revenue_Growth_Project_2.pdf)
+- [Revenue Output Analysis](https://github.com/Ogechi-Godson-Ogu/Project-2-Electricity-Distribution-Financial-Modelling/blob/main/Project%20Documentation/SWEB_Financial_Modelling_Revenue_Output_Project_2.pdf)
+
 ## 12. Data and Methodology Note
 
 The financial values presented in this project represent calculated annual import fixed charges derived from daily import fixed-charge rates and the applicable financial-year day counts.
