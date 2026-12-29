@@ -67,7 +67,7 @@ The project involved the use of the following Excel functions and analytical tec
 | ROUND | Controlling numerical precision |
 | SUMIF / SUMIFS | Aggregating annual fixed charges by customer band |
 | COUNTIFS | Counting customers within charging bands using defined conditions |
-| DATEDIF | Date-related calculations |
+| DATEDIF | Calculating the number of days within each financial year, including leap-year adjustments|
 | PivotTables | Independently summarising annual fixed charges by band |
 | Charts | Presenting financial analysis and comparisons |
 
@@ -88,6 +88,8 @@ Daily import fixed-charge rates were retrieved for each reporting year from 2021
 The model used lookup functions, including XLOOKUP and INDEX/MATCH, to retrieve the required values.
 
 ### 5.3 Annual Fixed Charge Calculation
+
+The DATEDIF function was used to determine the number of days in each financial year, ensuring that annual fixed-charge calculations reflected the correct reporting-period duration.
 
 The daily import fixed charge was converted into an annual monetary amount using the number of days in the relevant financial year.
 
