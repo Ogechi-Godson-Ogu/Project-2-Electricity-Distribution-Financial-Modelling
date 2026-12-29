@@ -43,7 +43,7 @@ The project covers four electricity distribution network areas:
 
 **Customer classification:** Residual Charging Groups (RCG) Bands 1–4
 
-**Financial year: 1 April of the preceding calendar year to 31 March of the named financial year.
+**Financial year:** 1 April of the preceding calendar year to 31 March of the named financial year.
 
 ## 3. Tools and Technologies
 
@@ -255,6 +255,10 @@ Using alternative aggregation methods helped strengthen the reliability and cons
 ## 11. Project Deliverables
 
 The project was developed as a separate financial modelling exercise covering four electricity distribution network areas.
+
+**Main Excel Workbook:** [Download Financial_Modelling_Project_2.xlsx](Financial_Modelling_Project_2.xlsx)
+
+The workbook contains the customer-level financial models, annual fixed-charge outputs and customer distribution analyses for all four network areas.
 
 The workbook contains 12 principal analytical worksheets:
 
