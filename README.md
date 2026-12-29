@@ -43,7 +43,7 @@ The project covers four electricity distribution network areas:
 
 **Customer classification:** Residual Charging Groups (RCG) Bands 1–4
 
-**Financial year:** 1 April to 31 March of the following calendar year.
+**Financial year: 1 April of the preceding calendar year to 31 March of the named financial year.
 
 ## 3. Tools and Technologies
 
@@ -256,23 +256,24 @@ Using alternative aggregation methods helped strengthen the reliability and cons
 
 The project was developed as a separate financial modelling exercise covering four electricity distribution network areas.
 
-The workbook contains 12 principal analytical sheets:
+The workbook contains 12 principal analytical worksheets:
 
-|No.	Worksheet name
+| No. | Exact worksheet name |
+|---:|---|
+| 1 | `EMEB` |
+| 2 | `Revenue_Output` |
+| 3 | `Customer_Revenue_Growth_Output` |
+| 4 | `MIDE` |
+| 5 | `MIDE_Revenue_Output` |
+| 6 | `MCustomer_Revenue_Growth_Output` |
+| 7 | `SWAE` |
+| 8 | `SWAE_Revenue_Output` |
+| 9 | `SCustomer_Revenue_Growth_Output` |
+| 10 | `SWEB` |
+| 11 | `SWEB_Revenue_Output` |
+| 12 | `SWCustomer_Revenue_Growth_Output` |
 
-1	    EMEB
-2	    Revenue_Output
-3	    Customer_Revenue_Growth_Output
-4	    MIDE
-5    	MIDE_Revenue_Output
-6    	MCustomer_Revenue_Growth_Output
-7     SWAE
-8	    SWAE_Revenue_Output
-9	    SCustomer_Revenue_Growth_Output
-10	  SWEB
-11	  SWEB_Revenue_Output
-12	  SWCustomer_Revenue_Growth_Output
-The workbook also contains supporting instruction and administrative sheets.
+The workbook also contains supporting instruction and administrative worksheets.
 
 ## Supporting Documentation
 
